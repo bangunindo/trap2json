@@ -1,4 +1,12 @@
 # Trap2JSON
+
+> [!WARNING]
+> **This project is no longer maintained.** No new features, bug fixes, or
+> security updates will be released.
+>
+> Its spiritual successor is [Patrolli](https://github.com/bangunindo/patrolli).
+> Please use it for new deployments and consider migrating existing ones.
+
 Listens to SNMP Trap, converts it to json, and forwards it to zabbix, kafka,
 mqtt broker, http server or proxy it to other trap receiver.
 Internally it uses snmptrapd to listen to incoming trap message, output it
